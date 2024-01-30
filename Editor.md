@@ -8,7 +8,7 @@ The game editor lets you create your own levels.
 ## Drawing
 Select the desired tool on the left Side.
 Draw by dragging and or clicking in the desired cells
-### Shortcuts-Mac:
+## Shortcuts-Mac:
 ### With scrolling
 |  Shortcut |  Definition |
 |---|---|
@@ -28,7 +28,7 @@ Draw by dragging and or clicking in the desired cells
 | <kbd>⌘ Command</kbd> + <kbd>S</kbd> | Save |
 | <kbd>⌘ Command</kbd> + <kbd>E</kbd> | Export |
 
-### Shortcuts-Windows:
+## Shortcuts-Windows:
 ### With scrolling
 |  Shortcut |  Definition |
 |---|---|
