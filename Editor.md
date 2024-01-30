@@ -18,7 +18,7 @@ Draw by dragging and or clicking in the desired cells
 ### Editor Shortcuts
 |  Shortcut |  Definition |
 |---|---|
-| <kbd>⇧ Shift</kbd> | Draw straight line |
+| <kbd>CTRL</kbd> | Draw straight line |
 
 ### UI Shortcuts
 |  Shortcut |  Definition |
@@ -38,12 +38,12 @@ Draw by dragging and or clicking in the desired cells
 ### Editor Shortcuts
 |  Shortcut |  Definition |
 |---|---|
-| <kbd>⇧ Shift</kbd> | Draw straight line |
+| <kbd>CTRL</kbd> | Draw straight line |
 
 ### UI Shortcuts
 |  Shortcut |  Definition |
 |---|---|
-| <kbd>⇧ Shift</kbd> + <kbd>Z</kbd>   |  Undo |
+| <kbd>CTRL</kbd> + <kbd>Z</kbd>   |  Undo |
 | <kbd>CTRL</kbd> + <kbd>⇧ Shift</kbd> + <kbd>Z</kbd>   |  Redo |
 | <kbd>CTRL</kbd> + <kbd>S</kbd> | Save |
 | <kbd>CTRL</kbd> + <kbd>E</kbd> | Export |
