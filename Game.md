@@ -9,6 +9,7 @@ Also a player can collect coins. Together with the amount of coins collected, an
 | <kbd>A</kbd> or <kbd>←</kbd>| Move left  |
 | <kbd>S</kbd> or <kbd>↓</kbd>| Move back  |
 | <kbd>D</kbd> or <kbd>→</kbd>| Move right |
+| <kbd>+</kbd> | Switch mini map |
 # Rules
 
 * A player can get damage by dynamic or static Enemies.
